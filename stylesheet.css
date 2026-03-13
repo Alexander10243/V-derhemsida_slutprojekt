@@ -1,0 +1,41 @@
+.grid-container {
+    display:grid;
+    grid-template-areas:
+    'header'
+    'menu'
+    'oversight'
+    'main'
+    'footer';
+    gap: 10px;
+    background-color:#F8F8F8;
+}
+
+header {
+    grid-area: header;
+    background-color:#F8F8F8;
+}
+
+menu {
+    grid-area: menu;
+    background-color:#F8F8F8;
+    margin: 0px;
+    padding: 0px;
+}
+
+.oversight {
+    grid-area: oversight;
+    background-color:#F8F8F8;
+}
+
+main {
+    grid-area: main;
+    background-color:#F8F8F8;
+}
+
+footer {
+    grid-area: footer;
+    background-color:#F8F8F8;
+}
+
+
+
