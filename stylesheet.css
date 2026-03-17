@@ -15,16 +15,39 @@ header {
     background-color:#F8F8F8;
 }
 
-menu {
+nav {
     grid-area: menu;
     background-color:#F8F8F8;
     margin: 0px;
     padding: 0px;
 }
 
+nav ul {
+
+list-style-type: none;
+display: flex;
+justify-content: space-around;
+
+}
+
 .oversight {
     grid-area: oversight;
     background-color:#F8F8F8;
+    border-style: solid;
+    border-color: black;
+    border-radius: 1rem;
+
+    justify-self: center;
+    width: 60%;
+    max-width: 400px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 200px;
+    padding: 0.1rem
+
 }
 
 main {
@@ -43,12 +66,13 @@ footer {
     text-decoration: none;
     white-space: nowrap;
     position: relative;
-    padding: 5.3rem;
+    padding: 1.8rem;
 
 }
 
 .navigation-list-active {
 
+    display: inline-block;
     color: black;
     font-family: 'Times New Roman', sans-serif, serif;
     font-size: xx-large;
@@ -70,10 +94,3 @@ footer {
 
 }
 
-.oversight {
-    grid-area: span 2 / span 5;
-    border-style: line;
-    border-color: black;
-    border-radius: 1rem;
-
-}
