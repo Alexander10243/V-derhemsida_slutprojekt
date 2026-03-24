@@ -8,11 +8,15 @@
     'footer';
     gap: 10px;
     background-color:#F8F8F8;
+    width: 1fr;
 }
 
 header {
     grid-area: header;
     background-color:#F8F8F8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 nav {
@@ -24,40 +28,51 @@ nav {
 
 nav ul {
 
-list-style-type: none;
 display: flex;
+list-style-type: none;
 justify-content: space-around;
 
 }
 
 .oversight {
+
     grid-area: oversight;
     background-color:#F8F8F8;
-    border-style: solid;
-    border-color: black;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid #ddd; 
     border-radius: 1rem;
 
+    /* Flyttar div'en till mitten */
     justify-self: center;
-    width: 60%;
-    max-width: 400px;
+    width: 75%;
+    max-width: 450px;
 
+    /* Använder flexbox för att centrera texten */
     display: flex;
     justify-content: center;
     align-items: center;
 
-    min-height: 200px;
-    padding: 0.1rem
+    /* Skapar en höjd på minst 200 pixlar med lite padding. */
+    min-height: 220px;
+    padding: 0.5rem
 
 }
 
 main {
     grid-area: main;
     background-color:#F8F8F8;
+    padding: 2rem;
 }
 
 footer {
     grid-area: footer;
     background-color:#F8F8F8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 0.1rem;
+    font-size: xx-large;
 }
 
 .navigation-list {
@@ -94,3 +109,30 @@ footer {
 
 }
 
+.table {
+
+    background-color:#F8F8F8;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    border: 1px solid #ddd; 
+    border-radius: 1rem;
+
+        /* Flyttar tabellen till mitten */
+    justify-self: center;
+    width: 75%;
+    max-width: 600px;
+
+    font-size: x-large;
+    padding: 0.2rem;
+    border-collapse: collapse;
+
+}
+
+.table th, .table td {
+
+padding: 1rem;
+text-align: left;
+border-left: 2px solid #828282;
+border-right: 2px  solid #828282;
+border-block: 2px solid #828282;
+
+}
