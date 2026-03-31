@@ -14,7 +14,7 @@
             <header>
                 <h1>Nordiska Väderinstitutet (NVI)</h1>
             </header>
-            
+            <!--Sidans navigationssystem-->
             <nav>
                 <ul>
 
@@ -32,11 +32,15 @@
             </nav>
 
             <div class="oversight">
-                <p>dåre</p>
+                <table>
+                    
+                    <tbody id="oversight-content"></tbody>
+
+                </table>
             </div>
 
             <main>
-
+                <!--Väder-tabellen-->
                 <table class="table">
                     <thead>
                         <tr>
@@ -45,6 +49,7 @@
                             <th>Ikon</th>
                         </tr>
                     </thead>
+                    <!--Hämtar innehåll från javascript-->
                     <tbody class="temp-content">
 
                     </tbody>
@@ -52,9 +57,9 @@
                 </table>
 
             </main>
-                    
+            <!--Länkar javascripten-->
             <script src="script.js"></script>
-
+            <!--Kontakt information-->
             <footer>
                 <span>
                     Kontaktperson: Erik Stratus, Webbredaktör
