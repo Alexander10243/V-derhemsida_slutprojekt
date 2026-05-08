@@ -6,9 +6,10 @@
     'oversight'
     'main'
     'footer';
-    gap: 10px;
-    background-color:#F8F8F8;
-    width: 1fr;
+    gap: 1rem;
+    background-color: transparent;
+    /* Typsnitt */
+    font-family: 'Times New Roman', sans-serif, serif;
 }
 
 header {
@@ -40,7 +41,7 @@ justify-content: space-around;
 
     grid-area: oversight;
     background-color:#F8F8F8;
-    /* Boxshadow */
+    /* Boxshadow för mjukare övergång*/
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     border: 1px solid #ddd; 
     border-radius: 1rem;
@@ -71,6 +72,7 @@ main {
 footer {
     grid-area: footer;
     background-color:#F8F8F8;
+    /* Lägger elementen under varandra */ 
     display: flex;
     justify-content: center;
     align-items: center;
@@ -80,7 +82,7 @@ footer {
 }
 
 .navigation-list {
-
+    /* Fördelar elementen i navigationen */
     letter-spacing: .0125rem;
     text-decoration: none;
     white-space: nowrap;
@@ -90,7 +92,7 @@ footer {
 }
 
 .navigation-list-active {
-
+    /* Röd betoning på den aktiva sidan */
     display: inline-block;
     color: black;
     font-family: 'Times New Roman', sans-serif, serif;
@@ -109,14 +111,20 @@ footer {
     font-family: 'Times New Roman', sans-serif, serif;
     font-size: xx-large;
     /* När du inte är inne på sidan är linjen under "osynlig" */
-    text-decoration-line: underline;
-    text-decoration-color: #F8F8F8;
+    text-decoration: none;
+
+}
+
+.navigation-list-non-active:hover {
+    /* Hover effekt på länkarna som inte är aktiva */
+    text-decoration: underline;
+    text-decoration-color: black;
 
 }
 
 .table {
-
     background-color:#F8F8F8;
+    /* Boxshadows för mjukare övergång */
     box-shadow: 0 4px 12px rgba(0,0,0,0.05);
     border: 1px solid #ddd; 
     border-radius: 1rem;
@@ -145,8 +153,24 @@ border-block: 2px solid #828282;
 #oversight-content {
 
     font-size: xx-large;
-    display: flex;
-    justify-content: space-around;
-    padding: 1rem;
 
+    
+}
+
+body {
+    /* Lägger bakgrunden utanför elementen */
+    background-image: url('img/Blåhimmel.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+
+}
+
+header, .oversight, main, footer {
+    /* Tonar från ljusblå till en något mörkare blå */
+    background: linear-gradient(to bottom, #e0f2fe, #bae6fd);
+    
+    /* kanter och skuggor */
+    border: 1px solid #7dd3fc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }

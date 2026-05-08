@@ -4,47 +4,56 @@
 
     <head>
         <title>Väder</title>
+        <!--Tillåter specialtecken å,ä och ö-->
         <meta charset="UTF-8">
+        <!--Länkar CSS-->
         <link href = "stylesheet.css" rel = "stylesheet" />
-        <script src="script.js"></script>
-        
+        <!--Länkar chart-->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
     </head>
 
     <body>
         <div class="grid-container">
             <header>
-                <p>hej</p>
+                <h1>Nordiska Väderinstitutet (NVI)</h1>
             </header>
-            
+            <!--Navigationsmeny-->
             <nav>
                 <ul>
-
-                <list class="navigation-list">
+                     <!--Klasserna visar vilken sida som användaren befinner sig på-->
+                <li class="navigation-list">
                     <a class="navigation-list-non-active" href="index.html">Översikt</a>
-                </list>
-                <list class="navigation-list">
+                </li>
+                <li class="navigation-list">
                     <a class="navigation-list-non-active" href="tabell.html">Tabell</a>
-                </list>
-                <list class="navigation-list">
+                </li>
+                <li class="navigation-list">
                     <a class="navigation-list-active" href="diagram.html">Diagram</a>
-                </list>
+                </li>
 
                 </ul>
             </nav>
 
-            <div class="oversight">
-                <p>dåre</p>
-            </div>
-
             <main>
-                <p>moo</p>
+                <!--Målar upp diagrammet, innehållet hämtas från javascript-->
+                <canvas id="diagram"></canvas>
             </main>
-
+            <!--Kontaktinformation-->
             <footer>
-                <p>skinka</p>
+                <span>
+                    Kontaktperson: Erik Stratus, Webbredaktör
+                </span>
+                <span>
+                    E-post: info@nordiskavader.se
+                </span>
+                <span>
+                    Telefonnummer: 08-555 123 45
+                </span>
             </footer>
 
         </div>
+        <!--Länkar javascript-->
+        <script src="script.js"></script>
     </body>
 
 </html>

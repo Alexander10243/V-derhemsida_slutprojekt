@@ -4,47 +4,77 @@
 
     <head>
         <title>Väder</title>
+        <!--Tillåter specialtecken som å,ä och ö-->
         <meta charset="UTF-8">
+        <!--Länkar CSS-->
         <link href = "stylesheet.css" rel = "stylesheet" />
-        <script src="script.js"></script>
         
     </head>
 
     <body>
         <div class="grid-container">
             <header>
-                <p>hej</p>
+                <h1>Nordiska Väderinstitutet (NVI)</h1>
             </header>
-            
+            <!--Sidans navigationssystem-->
             <nav>
                 <ul>
-
-                <list class="navigation-list">
+                     <!--Klasserna visar vilken sida som användaren befinner sig på-->
+                <li class="navigation-list">
                     <a class="navigation-list-non-active" href="index.html">Översikt</a>
-                </list>
-                <list class="navigation-list">
+                </li>
+                <li class="navigation-list">
                     <a class="navigation-list-active" href="tabell.html">Tabell</a>
-                </list>
-                <list class="navigation-list">
+                </li>
+                <li class="navigation-list">
                     <a class="navigation-list-non-active" href="diagram.html">Diagram</a>
-                </list>
-
+                </li>
+                
                 </ul>
             </nav>
 
-            <div class="oversight">
-                <p>dåre</p>
-            </div>
-
             <main>
-                <p>moo</p>
-            </main>
+                
+                <table class="table">
+                    <!--Tabellrubrik-->
+                    <tr>
+                            <th>Klockslag</th>
+                            <th>Temp</th>
+                            <th id="table-head-content-day1"></th>
+                    </tr>
+                    <!--Hämtar Innehållet från javascripten-->
+                    <tbody id="table-body-content-day1"></tbody>
+                </table>
 
+                <br>
+
+                <table class="table">
+                    <!--Tabellrubrik-->
+                    <tr>
+                            <th>Temp</th>
+                            <th>Klockslag</th>
+                            <th id="table-head-content-day2"></th>
+                    </tr>
+                    <!--Hämtar innnehåll från javascript-->
+                    <tbody id="table-body-content-day2"></tbody>
+                </table>
+            </main>
+            <!--Kontakt information-->
             <footer>
-                <p>skinka</p>
+                <span>
+                    Kontaktperson: Erik Stratus, Webbredaktör
+                </span>
+                <span>
+                    E-post: info@nordiskavader.se
+                </span>
+                <span>
+                    Telefonnummer: 08-555 123 45
+                </span>
             </footer>
 
         </div>
+        <!--Länkar Javascript-->
+        <script src="script.js"></script>
     </body>
 
 </html>
