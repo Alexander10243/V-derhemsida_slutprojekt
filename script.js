@@ -1,5 +1,4 @@
 // Allmänna variabler
-const tableBody = document.querySelector('.temp-content');
 const dagar = ['Söndag', 'Måndag', 'Tisdag', 'Onsdag', 'Torsdag', 'Fredag', 'Lördag'];
 // skapar dagens datum
 const idag = new Date(); 
@@ -7,7 +6,7 @@ const idag = new Date();
 const dagindex = idag.getDay();
 const veckodag = dagar[dagindex];
 
-// Kör logiken för den sida användaren befinner sig på
+// Kör logiken för respektive sida användaren befinner sig på.
 if (window.location.pathname.includes("index.html")) {
     IndexSidalogik();
 }
@@ -20,7 +19,8 @@ if (window.location.pathname.includes("diagram.html")) {
 
 
 function IndexSidalogik() {
-
+    const tableBody = document.querySelector('.temp-content');
+    
     dagar.forEach((dag, i) => {
     // Sinus-matte: 15 är medeltemp, 5 är hur mycket det svänger
     // i * 0.8 justerar hur snabbt kurvan svänger över veckan
@@ -50,7 +50,7 @@ function IndexSidalogik() {
 
 
 // Innehållet i översikts rutan.
-    const box = document.getElementById('oversight-content')
+    const box = document.getElementById('oversight-content');
 
         const rad = `
         <tr>
@@ -121,8 +121,8 @@ function IndexSidalogik() {
             </tr>
         `;
 
-            tableBody2.innerHTML += TableBodyContent2
-        })
+            tableBody2.innerHTML += TableBodyContent2;
+        });
 
         }
 
@@ -142,7 +142,7 @@ const ctx = document.getElementById('diagram').getContext('2d');
 
   });
 
-const mittDiagram = new Chart(ctx, {
+        new Chart(ctx, {
             // Bestämmer diagramtyp.
             type: 'line', 
             // Definerar data och utseendet på linjen.

@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 
-<html>
+<html lang="sv">
 
     <head>
         <title>Väder</title>
         <!--Tillåter specialtecken som å,ä och ö-->
         <meta charset="UTF-8">
         <!--Länkar CSS-->
-        <link href = "stylesheet.css" rel = "stylesheet" />
+        <link href = "stylesheet.css" rel = "stylesheet">
         
     </head>
 
@@ -34,13 +34,15 @@
             </nav>
 
             <main>
-                
+                <!--Veckodag = id="table-head-content-day1"-->
+                <h1 id="table-head-content-day1"></h1>
+
                 <table class="table">
                     <!--Tabellrubrik-->
                     <tr>
                             <th>Klockslag</th>
                             <th>Temp</th>
-                            <th id="table-head-content-day1"></th>
+                            <th>Väder</th>
                     </tr>
                     <!--Hämtar Innehållet från javascripten-->
                     <tbody id="table-body-content-day1"></tbody>
@@ -48,12 +50,13 @@
 
                 <br>
 
+                <h1 id="table-head-content-day2"></h1>
                 <table class="table">
                     <!--Tabellrubrik-->
                     <tr>
                             <th>Temp</th>
                             <th>Klockslag</th>
-                            <th id="table-head-content-day2"></th>
+                            <th >Väder</th>
                     </tr>
                     <!--Hämtar innnehåll från javascript-->
                     <tbody id="table-body-content-day2"></tbody>

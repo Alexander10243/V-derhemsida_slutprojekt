@@ -174,3 +174,13 @@ header, .oversight, main, footer {
     border: 1px solid #7dd3fc;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
 }
+
+#table-head-content-day1 {
+    display: flex;
+    justify-self: center;
+}
+
+#table-head-content-day2 {
+    display: flex;
+    justify-self: center;
+}
